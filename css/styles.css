@@ -1,0 +1,781 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
+.bg-gray {
+  background: #fbfbfb;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: gainsboro;
+}
+a:hover {
+  cursor: pointer;
+}
+
+html {
+  font-size: 100%;
+} /*16px*/
+body {
+  background: white;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  line-height: 1.75;
+  color: #000000;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+h1, h2, h3, h4, h5 {
+  margin: 1rem 0 0.38rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 4.209rem;
+}
+
+h2 {
+  font-size: 3.157rem;
+}
+
+h3 {
+  font-size: 2.369rem;
+}
+
+h4 {
+  font-size: 1.777rem;
+}
+
+h5 {
+  font-size: 1.333rem;
+}
+
+small, .text_small {
+  font-size: 0.75rem;
+}
+
+.subtitle {
+  max-width: 75ch;
+  margin: 0 auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-top {
+  text-align: top;
+}
+
+@media all and (max-width: 768px) {
+  h1 {
+    font-size: 2.1045rem;
+  }
+  h2 {
+    font-size: 2.8413rem;
+  }
+  h3 {
+    font-size: 1.6583rem;
+  }
+  h4 {
+    font-size: 1.2439rem;
+  }
+  h5 {
+    font-size: 1rem;
+  }
+}
+html, body {
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: white;
+}
+body .button {
+  height: 2.1875rem;
+  width: 4.6875rem;
+  border: none;
+  text-align: center;
+  cursor: pointer;
+}
+body .butBlack {
+  background-color: black;
+  color: antiquewhite;
+}
+body .butBlack:hover {
+  cursor: pointer;
+  background-color: rgb(92, 91, 91);
+}
+body .butWhite {
+  background-color: white;
+}
+body .butWhite:hover {
+  cursor: pointer;
+  background-color: darkgray;
+}
+body .header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  max-height: 3.125rem;
+  padding: 1rem;
+}
+body .header .logo {
+  max-height: 3.125rem;
+}
+body .header .menu {
+  overflow: hidden;
+  font-size: small;
+}
+body .header .menu .menuOption {
+  color: black;
+  padding: 0.3rem;
+}
+body .header .menu .menuOption:hover {
+  cursor: pointer;
+  color: rgb(92, 91, 91);
+}
+body .header .cola {
+  justify-content: right;
+  align-items: center;
+  display: flex;
+  padding: 1rem;
+  gap: 0.12rem;
+}
+body .header .cola1 {
+  gap: 3rem;
+}
+body .linha {
+  border-top: 0.1875rem solid #dbdbdb;
+}
+body .titlecard {
+  padding-top: 1.25rem;
+  max-width: 37.5rem;
+  margin: 1.25rem auto;
+  text-align: center;
+}
+body .title {
+  font-weight: bold;
+}
+body .text01 {
+  display: block;
+}
+body .but02 {
+  width: 5.625rem;
+  height: 2.1875rem;
+  border: none;
+  text-align: center;
+  cursor: pointer;
+}
+body .but02:hover {
+  cursor: pointer;
+  background-color: darkgray;
+}
+body .but03 {
+  width: 6.25rem;
+  height: 2.1875rem;
+  border: none;
+  text-align: center;
+  cursor: pointer;
+}
+body .cola2 {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  padding: 1rem;
+  gap: 0.12rem;
+}
+body .butBlue {
+  background-color: rgb(35, 137, 221);
+  color: antiquewhite;
+}
+body .vidOverlay {
+  position: relative;
+  display: flex;
+  height: 18.75rem;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 31.25rem;
+  margin: 0 auto;
+}
+body .video {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body .button04 {
+  position: absolute;
+  bottom: -1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  padding: 0.625rem 0.9375rem;
+  background-color: rgb(35, 137, 221);
+  color: antiquewhite;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+body .space {
+  text-align: center;
+  padding-top: 2.5rem;
+  max-width: 37.5rem;
+  margin: 1.25rem auto;
+  text-align: center;
+}
+body .img2 {
+  display: flex;
+  height: 18.75rem;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 31.25rem;
+  margin: 0 auto;
+}
+body .vidBack {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  padding-top: 9.375rem;
+  max-height: 12.55rem;
+  width: 100vw;
+}
+body .vidBackground {
+  position: absolute;
+  z-index: 0;
+  clip-path: inset(18.75rem 0rem);
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 120vw;
+}
+body .lilspace {
+  position: relative;
+  z-index: 2;
+  gap: 0.625rem 0.625rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  padding: 1.25rem;
+  max-width: 43.75rem;
+  margin: 1.25rem auto;
+  cursor: pointer;
+}
+body .bola {
+  padding: 0.3125rem;
+  height: 3.125rem;
+  width: 3.125rem;
+}
+body .headless {
+  padding: 0.625rem;
+  border: none;
+}
+body .headless:hover {
+  cursor: pointer;
+  background-color: rgb(35, 137, 221);
+}
+body .headless:hover .bola {
+  visibility: hidden;
+}
+body .chooseArea {
+  padding-top: 9.375rem;
+  text-align: center;
+  max-width: 37.5rem;
+  margin: 1.25rem auto;
+  text-align: center;
+}
+body .choicetitle {
+  font-size: 1.5625rem;
+  padding-bottom: 0.625rem;
+}
+body .butBlue:hover {
+  cursor: pointer;
+  background-color: darkblue;
+}
+body .butRound {
+  border-radius: 0.9375rem;
+}
+body .studiesGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr;
+  margin: 0rem auto;
+  justify-items: center;
+  align-items: center;
+  gap: 1rem;
+  width: 100vw;
+}
+body .imgStudies {
+  height: 7.5rem;
+  width: 11.25rem;
+  display: block;
+  margin: 0 auto;
+  padding-bottom: 0.3125rem;
+}
+body .studiesBut {
+  width: 5rem;
+  height: 2.1875rem;
+  border: none;
+  text-align: center;
+  cursor: pointer;
+}
+body .studyBlock {
+  display: inline;
+  justify-items: center;
+  align-items: center;
+  position: relative;
+}
+body .studyTitle {
+  display: block;
+  font-size: small;
+}
+body .wizard {
+  position: absolute;
+  font-size: small;
+  font-weight: bold;
+}
+body .ad {
+  background-color: rgb(35, 137, 221);
+  display: flex;
+  max-width: 50rem;
+  margin: 1.25rem auto;
+  text-align: center;
+  height: 12.5rem;
+  margin-top: 6.25rem;
+  padding: 1.875rem;
+  justify-content: space-between;
+  align-items: center;
+  color: #dbdbdb;
+  font-size: large;
+  font-weight: bold;
+  border-radius: 0.9375rem;
+}
+body .footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr;
+  padding: 1.875rem;
+  font-size: 0.625rem;
+  justify-items: center;
+}
+body .footerTitle {
+  font-size: 0.75rem;
+  margin-bottom: 0.3125rem;
+}
+body .footerOptions:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  body .studiesGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    max-width: 35rem;
+    margin: 1rem auto;
+    justify-items: center;
+    align-items: center;
+    gap: 2rem;
+    width: 100vw;
+  }
+  body .imgStudies {
+    height: 7.5rem;
+    width: 11.25rem;
+    display: block;
+    margin: 0 auto;
+    padding-bottom: 0.3125rem;
+  }
+  body .studiesBut {
+    width: 5rem;
+    height: 2.1875rem;
+    border: none;
+    text-align: center;
+    cursor: pointer;
+  }
+  body .studyBlock {
+    display: inline;
+    justify-items: center;
+    align-items: center;
+    position: relative;
+  }
+  body .studyTitle {
+    display: block;
+    font-size: small;
+  }
+  body .wizard {
+    position: absolute;
+    font-size: small;
+    font-weight: bold;
+  }
+  body .ad {
+    background-color: rgb(35, 137, 221);
+    display: flex;
+    max-width: 30rem;
+    margin: 1rem auto;
+    text-align: center;
+    height: 11rem;
+    margin-top: 6.25rem;
+    padding: 1.875rem;
+    justify-content: space-between;
+    align-items: center;
+    color: #dbdbdb;
+    font-size: large;
+    font-weight: bold;
+    border-radius: 0.9rem;
+  }
+}
+@media (max-width: 768px) {
+  h3 {
+    font-size: 1.2rem;
+  }
+  body {
+    background-color: white;
+  }
+  body .button {
+    height: 2rem;
+    width: 4rem;
+    border: none;
+    text-align: center;
+    cursor: pointer;
+  }
+  body .butBlack {
+    background-color: black;
+    color: antiquewhite;
+  }
+  body .butBlack:hover {
+    cursor: pointer;
+    background-color: rgb(92, 91, 91);
+  }
+  body .butWhite {
+    background-color: white;
+  }
+  body .butWhite:hover {
+    cursor: pointer;
+    background-color: darkgray;
+  }
+  body .header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    max-height: 2.5rem;
+    margin-top: 0.7rem;
+  }
+  body .header .logo {
+    max-height: 2rem;
+  }
+  body .header .menu {
+    overflow: hidden;
+    font-size: 0.4rem;
+  }
+  body .header .menu .menuOption {
+    color: black;
+  }
+  body .header .menu .menuOption:hover {
+    cursor: pointer;
+    color: rgb(92, 91, 91);
+  }
+  body .header .cola {
+    justify-content: right;
+    align-items: center;
+    display: flex;
+    gap: 0.1rem;
+  }
+  body .header .cola1 {
+    gap: 1.5rem;
+  }
+  body .linha {
+    border-top: 0.1rem solid #dbdbdb;
+  }
+  body .titlecard {
+    padding-top: 1rem;
+    max-width: 37rem;
+    margin: 1rem auto;
+    text-align: center;
+  }
+  body .title {
+    font-weight: bold;
+    font-size: 1.5rem;
+  }
+  body .text01 {
+    display: block;
+    font-size: 0.8rem;
+  }
+  body .but02 {
+    width: 4.3rem;
+    height: 2.1875rem;
+    border: none;
+    text-align: center;
+    cursor: pointer;
+    font-size: 0.7rem;
+  }
+  body .but02:hover {
+    cursor: pointer;
+    background-color: darkgray;
+  }
+  body .but03 {
+    width: 6rem;
+    height: 2.1875rem;
+    border: none;
+    text-align: center;
+    font-size: 0.8rem;
+    cursor: pointer;
+  }
+  body .cola2 {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 0.7rem;
+    gap: 0.1rem;
+  }
+  body .butBlue {
+    background-color: rgb(35, 137, 221);
+    color: antiquewhite;
+  }
+  body .vidOverlay {
+    position: relative;
+    display: flex;
+    height: 13rem;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 31rem;
+    margin: 0 auto;
+  }
+  body .video {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  body .button04 {
+    position: absolute;
+    bottom: -1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    padding: 0.625rem 0.9375rem;
+    background-color: rgb(35, 137, 221);
+    color: antiquewhite;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    font-size: 0.8rem;
+  }
+  body .space {
+    text-align: center;
+    padding-top: 1rem;
+    max-width: 37rem;
+    margin: 0.5rem auto;
+    text-align: center;
+    font-size: 0.8rem;
+  }
+  body .img2 {
+    display: flex;
+    height: 13rem;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 31rem;
+    margin: 0 auto;
+  }
+  body .vidBack {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    padding-top: 11rem;
+    max-height: 19rem;
+    width: 100vw;
+  }
+  body .vidBackground {
+    position: absolute;
+    z-index: 0;
+    clip-path: inset(1rem 0rem);
+    margin-left: -50vw;
+    margin-right: -50vw;
+    width: 120vw;
+  }
+  body .lilspace {
+    position: relative;
+    z-index: 2;
+    gap: 0.62rem 0.62rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    padding: 1.2rem;
+    max-width: 43.7rem;
+    margin: 1.2rem auto;
+    cursor: pointer;
+  }
+  body .bola {
+    padding: 0.3125rem;
+    height: 3.125rem;
+    width: 3.125rem;
+  }
+  body .headless {
+    padding: 0.62rem;
+    border: none;
+  }
+  body .headless:hover {
+    cursor: pointer;
+    background-color: rgb(35, 137, 221);
+  }
+  body .headless:hover .bola {
+    visibility: hidden;
+  }
+  body .chooseArea {
+    padding-top: 9rem;
+    text-align: center;
+    max-width: 37rem;
+    margin: 1rem auto;
+    text-align: center;
+  }
+  body .choicetitle {
+    font-size: 1rem;
+    padding-bottom: 0.62rem;
+  }
+  body .butBlue:hover {
+    cursor: pointer;
+    background-color: darkblue;
+  }
+  body .butRound {
+    border-radius: 0.9rem;
+  }
+  body .studiesGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    width: 80vw;
+    gap: 1.4rem;
+  }
+  body .imgStudies {
+    height: 5rem;
+    width: 8rem;
+    margin: 0 auto;
+    padding-bottom: 0.3rem;
+  }
+  body .studiesBut {
+    width: 4rem;
+    height: 1.7rem;
+    border: none;
+    text-align: center;
+    cursor: pointer;
+    font-size: 0.6rem;
+  }
+  body .studyBlock {
+    display: inline;
+    justify-items: center;
+    align-items: center;
+    position: relative;
+  }
+  body .studyTitle {
+    display: block;
+    font-size: 0.6rem;
+  }
+  body .wizard {
+    position: absolute;
+    font-weight: bold;
+    font-size: 0.5rem;
+  }
+  body .ad {
+    background-color: rgb(35, 137, 221);
+    display: flex;
+    max-width: 20rem;
+    margin: 1rem auto;
+    text-align: center;
+    height: 10rem;
+    margin-top: 2rem;
+    padding: 1rem;
+    justify-content: space-between;
+    align-items: center;
+    color: #dbdbdb;
+    font-size: large;
+    font-weight: bold;
+    border-radius: 0.9rem;
+  }
+  body .footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    padding: 1rem;
+    font-size: 0.6rem;
+    justify-items: center;
+  }
+  body .footerTitle {
+    font-size: 0.7rem;
+    margin-bottom: 0.28rem;
+  }
+  body .footerOptions:hover {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+}/*# sourceMappingURL=styles.css.map */

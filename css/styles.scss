@@ -1,0 +1,708 @@
+@import 'colors';
+@import 'reset';
+@import 'typography';
+
+
+html, body {
+    font-family: 'Inter', sans-serif;
+}
+
+body{
+
+    background-color: white;
+    .button{
+                height: 2.1875rem; //35px
+                width: 4.6875rem; //75px
+                border:none;
+                text-align: center;
+                cursor: pointer;
+            }
+        .butBlack{
+            background-color: black;
+            color: antiquewhite;
+        }
+         .butBlack:hover{
+        cursor: pointer;
+        background-color: rgb(92, 91, 91);
+    }
+        .butWhite{
+            background-color: white;
+        }
+          .butWhite:hover{ 
+        cursor: pointer;
+        background-color: darkgray;
+    }
+   
+    .header{
+
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    max-height: 3.125rem; //50px
+    padding: 1rem;
+
+        .logo{
+         max-height: 3.125rem; //50px
+         }
+        .menu  {
+            overflow:hidden;
+             font-size: small;
+
+            .menuOption{
+                color: black;
+                padding: 0.3rem;
+             }
+            .menuOption:hover{
+            cursor: pointer;
+            color: rgb(92, 91, 91);
+            }
+        }
+        .cola{
+            justify-content:right;
+            align-items: center;
+            display: flex ;
+            padding: 1rem;
+            gap: 0.12rem
+
+        }
+        .cola1{
+            gap: 3rem;
+        }
+
+
+    }
+    .linha{
+            border-top: 0.1875rem solid #dbdbdb; //3px
+        }
+    .titlecard{
+      
+       padding-top: 1.25rem; //20px
+        max-width: 37.5rem; //600px
+        margin:  1.25rem auto; //20px
+        text-align: center;
+    }
+    .title{
+        font-weight: bold;
+    }
+    .text01{
+        display: block;
+    }
+    .but02{
+        width: 5.625rem; //90px
+        height: 2.1875rem; //35px
+        border:none;
+        text-align: center;
+        cursor: pointer;
+    }
+       .but02:hover{ 
+        cursor: pointer;
+        background-color: darkgray;
+    }
+   
+    .but03{
+        width: 6.25rem; //100px
+        height: 2.1875rem; //35px
+        border:none;
+        text-align: center;
+    cursor: pointer;
+    }
+    .cola2{
+        justify-content:center;
+        align-items: center;
+        display: flex ;
+        padding: 1rem;
+        gap: 0.12rem
+
+    }
+    .butBlue{
+         background-color: rgb(35, 137, 221) ;
+        color: antiquewhite;
+    }
+  
+    .vidOverlay{
+        position: relative;
+        display: flex;
+        height: 18.75rem; //300px
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        max-width: 31.25rem;      // vídeo não fica maior que isso  500px
+        margin: 0 auto;        
+        
+        
+    }
+    .video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+       
+    }
+    .button04{
+        position: absolute;
+        bottom: -1.25rem;   //-20px   
+        left: 50%;          
+        transform: translateX(-50%); // foi preciso para ficar exatamente ao centro 
+        z-index: 2;
+        padding: 0.625rem 0.9375rem; //10px 15px
+        background-color: rgba(35, 137, 221);
+        color: antiquewhite;
+        border: none;
+        border-radius: 1rem;//16px
+        cursor: pointer;
+        font-size: 0.875rem; //14px
+    }
+    .space{
+        
+        text-align: center;
+        padding-top: 2.5rem; //40px
+        max-width: 37.5rem;  //600px
+        margin: 1.25rem auto;  //20px
+        text-align: center;
+    }
+    .img2{
+    
+        display: flex;
+        height: 18.75rem; //300px
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        max-width: 31.25rem;      // imagem não fica maior que isso  500px
+        margin: 0 auto;       
+        
+    }
+    .vidBack {
+        display: flex;
+        position: relative;        
+        justify-content: center;
+        align-items: center;
+        padding-top: 9.375rem; //150px
+        max-height: 12.55rem; //200px
+        width: 100vw;
+        
+        
+    }
+    .vidBackground{
+        position: absolute;
+        z-index: 0;
+         clip-path: inset(18.75rem 0rem); // top right bottom left 300px 0px
+         margin-left: -50vw; 
+         margin-right: -50vw;
+         width: 120vw; //olá stor, demorei 2 semanas neste video, agora que vejo o quão facil é apetece-me bater-me!
+
+    }
+    
+    .lilspace{
+        position: relative;
+        z-index: 2;
+        gap: 0.625rem 0.625rem; // 10px 10px
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        padding: 1.25rem; //20px
+        max-width: 43.75rem;  //700px
+        margin: 1.25rem auto;  //20px
+        cursor: pointer;
+    
+    }
+    .bola{
+        padding: 0.3125rem; //5px
+        height: 3.125rem; //50px
+        width: 3.125rem; //50px
+    }
+    .headless{
+        padding: 0.625rem; // 10px
+        border: none;
+    }
+    .headless:hover{
+        cursor: pointer;
+        background-color: rgb(35, 137, 221);
+    }
+    .headless:hover .bola{
+        visibility: hidden; // ta feio, por aqui alguma coisa mais bonita
+    }
+    .chooseArea{
+        padding-top: 9.375rem; //150px
+        text-align: center;
+        max-width: 37.5rem; //600px
+        margin: 1.25rem auto;  //20px
+        text-align: center;
+    }
+    .choicetitle{
+        font-size: 1.5625rem; // default estava 28.432 (era muito grande) 25px
+        padding-bottom: 0.625rem; //10px
+    }
+    .butBlue:hover{
+        cursor: pointer;
+        background-color: darkblue;
+    }
+    .butRound{
+        border-radius: 0.9375rem; //15px
+    }
+
+    .studiesGrid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+       // max-width: 37.5rem;      //600px
+        margin: 0rem auto;     
+        justify-items: center;
+        align-items: center; //pq e que n ta no centro??
+        gap: 1rem;
+        width: 100vw;
+        
+        
+    }
+    .imgStudies{
+     height: 7.5rem; //120px
+     width: 11.25rem; //180px
+     display: block;
+     margin: 0 auto;
+     padding-bottom: 0.3125rem; //5px
+    }
+    .studiesBut{
+        width: 5rem; //80px
+        height: 2.1875rem; //35px
+        border:none;
+        text-align: center;
+        cursor: pointer;
+    }
+    .studyBlock{
+        display: inline; //os botoes nao estao inline pq?????
+        justify-items: center;
+        align-items: center;
+        position: relative;
+    }
+   
+    .studyTitle{
+        display: block;
+        font-size: small;
+    }
+    .wizard{
+        position:absolute;
+        font-size: small;
+        font-weight: bold;
+       
+    }
+    .ad{
+        background-color: rgba(35, 137, 221);
+        display: flex;
+        max-width: 50rem; //800px
+        margin: 1.25rem auto; //20px
+        text-align: center;
+        height: 12.5rem; //200px
+        margin-top: 6.25rem; //100px
+        padding: 1.875rem; //30px
+        justify-content: space-between;
+        align-items: center;
+        color: #dbdbdb;
+        font-size: large;
+        font-weight: bold;
+        border-radius: 0.9375rem; //15px
+    }
+
+    .footer{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+        padding:  1.875rem; //30px
+        font-size: 0.625rem; //10px
+        justify-items: center;
+    }
+    .footerTitle{
+        font-size: 0.75rem; //12px
+        margin-bottom: 0.3125rem; //5px
+    }
+    .footerOptions:hover{
+        text-decoration: underline;
+        cursor: pointer;
+    }
+}
+
+    //Agora Responsividade
+
+    @media (max-width: 1024px) { //tablet
+        body{
+            .studiesGrid{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        max-width: 35rem;      //600px
+        margin: 1rem auto;     
+        justify-items: center;
+        align-items: center; //pq e que n ta no centro??
+        gap: 2rem;
+        width: 100vw;
+        
+        
+    }
+    .imgStudies{
+     height: 7.5rem; //120px
+     width: 11.25rem; //180px
+     display: block;
+     margin: 0 auto;
+     padding-bottom: 0.3125rem; //5px
+    }
+    .studiesBut{
+        width: 5rem; //80px
+        height: 2.1875rem; //35px
+        border:none;
+        text-align: center;
+        cursor: pointer;
+    }
+    .studyBlock{
+        display: inline; //os botoes nao estao inline pq?????
+        justify-items: center;
+        align-items: center;
+        position: relative;
+    }
+   
+    .studyTitle{
+        display: block;
+        font-size: small;
+    }
+    .wizard{
+        position:absolute;
+        font-size: small;
+        font-weight: bold;
+       
+    }
+            .ad{
+        background-color: rgba(35, 137, 221);
+        display: flex;
+        max-width: 30rem; //800px
+        margin: 1rem auto; //20px
+        text-align: center;
+        height: 11rem; //200px
+        margin-top: 6.25rem; //100px
+        padding: 1.875rem; //30px
+        justify-content: space-between;
+        align-items: center;
+        color: #dbdbdb;
+        font-size: large;
+        font-weight: bold;
+        border-radius: 0.9rem; //15px
+    }
+        }
+    }
+  
+    @media (max-width: 768px) {//telemovel
+
+        h3{ font-size: 1.2rem;}
+    body{
+
+    background-color: white;
+    .button{
+                height: 2rem; 
+                width: 4rem; 
+                border:none;
+                text-align: center;
+                cursor: pointer;
+            }
+        .butBlack{
+            background-color: black;
+            color: antiquewhite;
+        }
+         .butBlack:hover{
+        cursor: pointer;
+        background-color: rgb(92, 91, 91);
+    }
+        .butWhite{
+            background-color: white;
+        }
+          .butWhite:hover{ 
+        cursor: pointer;
+        background-color: darkgray;
+    }
+   
+    .header{
+
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    max-height: 2.5rem;
+    margin-top: 0.7rem;
+
+        .logo{
+         max-height: 2rem; 
+         }
+        .menu  {
+            overflow:hidden;
+             font-size: 0.4rem;
+
+            .menuOption{
+                color: black;
+             }
+            .menuOption:hover{
+            cursor: pointer;
+            color: rgb(92, 91, 91);
+            }
+        }
+        .cola{
+            justify-content:right;
+            align-items: center;
+            display: flex ;
+            gap: 0.1rem
+
+        }
+        .cola1{
+            gap: 1.5rem;
+        }
+
+
+    }
+    .linha{
+            border-top: 0.1rem solid #dbdbdb; 
+        }
+    .titlecard{
+      
+       padding-top: 1rem; 
+        max-width: 37rem; 
+        margin:  1rem auto; 
+        text-align: center;
+    }
+    .title{
+        font-weight: bold;
+        font-size: 1.5rem;
+    }
+    .text01{
+        display: block;
+        font-size: 0.8rem;
+    }
+
+    .but02{
+        width: 4.3rem; //90px
+        height: 2.1875rem; //35px
+        border:none;
+        text-align: center;
+        cursor: pointer;
+        font-size: 0.7rem;
+    }
+       .but02:hover{ 
+        cursor: pointer;
+        background-color: darkgray;
+    }
+   
+    .but03{
+        width: 6rem; //100px
+        height: 2.1875rem; //35px
+        border:none;
+        text-align: center;
+        font-size: 0.8rem;
+    cursor: pointer;
+    }
+    .cola2{
+        justify-content:center;
+        align-items: center;
+        display: flex ;
+        padding: 0.7rem;
+        gap: 0.1rem
+
+    }
+    .butBlue{
+         background-color: rgb(35, 137, 221) ;
+        color: antiquewhite;
+    }
+  
+    .vidOverlay{
+        position: relative;
+        display: flex;
+        height: 13rem; //300px
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        max-width: 31rem;      // vídeo não fica maior que isso  500px
+        margin: 0 auto;        
+        
+        
+    }
+    .video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+       
+    }
+    .button04{
+        position: absolute;
+        bottom: -1.25rem;  
+        left: 50%;          
+        transform: translateX(-50%); // foi preciso para ficar exatamente ao centro 
+        z-index: 2;
+        padding: 0.625rem 0.9375rem;
+        background-color: rgba(35, 137, 221);
+        color: antiquewhite;
+        border: none;
+        border-radius: 1rem;
+        cursor: pointer;
+        font-size: 0.8rem; 
+    }
+    .space{
+        
+        text-align: center;
+        padding-top: 1rem; 
+        max-width: 37rem;  
+        margin: 0.5rem auto; 
+        text-align: center;
+        font-size: 0.8rem;
+    }
+    .img2{
+    
+        display: flex;
+        height: 13rem; 
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        max-width: 31rem;   
+        margin: 0 auto;       
+        
+    }
+    .vidBack {
+        display: flex;
+        position: relative;        
+        justify-content: center;
+        align-items: center;
+        padding-top: 11rem; 
+        max-height: 19rem; 
+        width: 100vw;
+        
+        
+    }
+    .vidBackground{
+        position: absolute;
+        z-index: 0;
+         clip-path: inset(1rem 0rem); // top right bottom left
+         margin-left: -50vw; 
+         margin-right: -50vw;
+         width: 120vw; //olá stor, demorei 2 semanas neste video, agora que vejo o quão facil é apetece-me bater-me!
+
+    }
+    
+    .lilspace{
+        position: relative;
+        z-index: 2;
+        gap: 0.62rem 0.62rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        padding: 1.2rem;
+        max-width: 43.7rem;  
+        margin: 1.2rem auto;  
+        cursor: pointer;
+    
+    }
+    .bola{
+        padding: 0.3125rem; 
+        height: 3.125rem; 
+        width: 3.125rem;
+    }
+    .headless{
+        padding: 0.62rem; 
+        border: none;
+    }
+    .headless:hover{
+        cursor: pointer;
+        background-color: rgb(35, 137, 221);
+    }
+    .headless:hover .bola{
+        visibility: hidden;
+    }
+    .chooseArea{
+        padding-top: 9rem; 
+        text-align: center;
+        max-width: 37rem; 
+        margin: 1rem auto;  
+        text-align: center;
+    }
+    .choicetitle{
+        font-size: 1rem;
+        padding-bottom: 0.62rem; 
+    }
+    .butBlue:hover{
+        cursor: pointer;
+        background-color: darkblue;
+    }
+    .butRound{
+        border-radius: 0.9rem; 
+    }
+
+    .studiesGrid{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr; 
+        justify-items: center;
+        align-items: center; //pq e que n ta no centro??
+        width: 80vw;
+        gap:1.4rem;
+    
+        
+        
+    }
+    .imgStudies{
+     height: 5rem; 
+     width: 8rem; 
+     margin: 0 auto;
+     padding-bottom: 0.3rem; 
+    }
+    .studiesBut{
+        width: 4rem; 
+        height: 1.7rem; 
+        border:none;
+        text-align: center;
+        cursor: pointer;
+        font-size: 0.6rem;
+    }
+    .studyBlock{
+        display: inline; //os botoes nao estao inline pq?????
+        justify-items: center;
+        align-items: center;
+        position: relative;
+    }
+   
+    .studyTitle{
+        display: block;
+        font-size: 0.6rem;
+    }
+    .wizard{
+        position:absolute;
+        font-weight: bold;
+        font-size: 0.5rem;
+    }
+    .ad{
+        background-color: rgba(35, 137, 221);
+        display: flex;
+        max-width: 20rem; 
+        margin: 1rem auto; 
+        text-align: center;
+        height: 10rem;
+        margin-top: 2rem; 
+        padding: 1rem; 
+        justify-content: space-between;
+        align-items: center;
+        color: #dbdbdb;
+        font-size: large;
+        font-weight: bold;
+        border-radius: 0.9rem; 
+    }
+
+    .footer{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+        padding:  1rem; 
+        font-size: 0.6rem; 
+        justify-items: center;
+    }
+    .footerTitle{
+        font-size: 0.7rem; 
+        margin-bottom: 0.28rem; 
+    }
+    .footerOptions:hover{
+        text-decoration: underline;
+        cursor: pointer;
+    }
+}
+
+        }
